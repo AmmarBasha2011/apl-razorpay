@@ -1,0 +1,20 @@
+{
+  "name": "razorpay",
+  "package": "razorpay",
+  "version": "1.0.0",
+  "title": "مكتبة razorpay — مكتبة razorpay للغة APL للغة APL",
+  "description": "مكتبة razorpay للغة APL. كلمات عربية للغة APL تلف حزمة razorpay.",
+  "entry": "razorpay_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "razorpay"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "razorpay"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-razorpay"
+}
