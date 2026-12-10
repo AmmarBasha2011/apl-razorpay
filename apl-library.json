@@ -3,7 +3,7 @@
  "package": "razorpay",
  "version": "1.0.0",
  "title": "مكتبة razorpay للغة APL",
- "description": "مكتبة razorpay للغة APL. كلمات عربية للغة APL تلف حزمة razorpay.",
+ "description": "إدارة المدفوعات عبر Razorpay بأسماء عربية: الطلبات والمبالغ والاسترداد.",
  "entry": "razorpay_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
